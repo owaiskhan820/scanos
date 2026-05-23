@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem C:\\\\Users\\\\Administrator\\\\Documents\\\\scanos\\\\ | Where-Object { $_.Name -ne 'node_modules' })"
+    ]
+  }
+}
