@@ -1,0 +1,11 @@
+{
+  "name": "scanos",
+  "version": "1.0.0",
+  "description": "An isolated, production-grade Node.js hardware scanning and compression bridge using native WIA bindings.",
+  "main": "index.js",
+  "author": "Owais Khan",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}
